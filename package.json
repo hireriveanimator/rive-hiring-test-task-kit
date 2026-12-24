@@ -1,0 +1,17 @@
+{
+  "name": "rive-hiring-test-task-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Paid test task brief, portfolio checklist and a .riv acceptance check for vetting a Rive animator before you hire.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@rive-app/webgl2": "^2.61.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Rive acceptance check</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 2rem; }
+      canvas { width: 400px; height: 400px; border: 1px solid #ddd; }
+      pre { white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <h1>Rive acceptance check</h1>
+    <input id="riv-file" type="file" accept=".riv" />
+    <pre id="report">Choose a .riv file to check it against src/contract.example.json</pre>
+    <canvas id="preview"></canvas>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

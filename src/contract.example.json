@@ -1,0 +1,17 @@
+{
+  "artboard": "Mascot",
+  "stateMachine": "Main",
+  "allowStateMachineInputs": false,
+  "viewModel": {
+    "name": "MascotVM",
+    "properties": {
+      "mood": "enumType",
+      "energy": "number",
+      "isTalking": "boolean",
+      "wave": "trigger"
+    },
+    "instances": []
+  },
+  "maxFileSizeKB": 300,
+  "allowReferencedAssets": false
+}
